@@ -1,0 +1,6 @@
+语音识别模型:SenseVoice(FunAudioLLM / 阿里巴巴通义实验室),
+由 k2-fsa/sherpa-onnx 项目转换为 ONNX 格式(sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17)。
+许可:FunASR Model Open Source License v1.1(可使用与再分发,须注明来源与作者、保留模型名)。
+下载地址:https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+
+语音活动检测:Silero VAD(snakers4/silero-vad,MIT 许可)。

@@ -1,0 +1,24 @@
+{
+  "name": "wenzhang-chaijie-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "文章拆解视频的固定画面工程:右栏文章卷轴 + 左栏宣纸墨画面。画面由 film.json 驱动,不需要改代码。",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/noise": "4.0.548",
+    "@remotion/paths": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "sherpa-onnx-node": "2.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

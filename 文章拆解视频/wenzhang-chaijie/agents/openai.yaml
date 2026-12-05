@@ -1,0 +1,7 @@
+interface:
+  display_name: "文章拆解视频"
+  short_description: "给一篇文章、一段配音(可加数字人视频),做出右边原文、左边要点画面的文章拆解视频"
+  default_prompt: "使用 $wenzhang-chaijie 把我给的文章和配音做成一条文章拆解视频。"
+
+policy:
+  allow_implicit_invocation: true
