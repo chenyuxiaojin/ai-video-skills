@@ -79,3 +79,5 @@ AI 剪辑课带回去的工具箱：14 款视频风格 skill（社区开源，�
 `skills/` 下 14 款均为原作者的作品，全部是 MIT 许可，本仓库原样收录、未改动内容，每个文件夹里保留了原作者的许可证文件（`LICENSE` 或 `UPSTREAM_LICENSE`）。收录的固定版本见 [SOURCES.md](SOURCES.md)。想要最新版请去原仓库。
 
 「文章拆解视频」是我自己写的，采用 [PolyForm Noncommercial 1.0.0](文章拆解视频/LICENSE)：个人、学习等非商业用途随便用、随便改；商用请先联系作者。它用到的语音识别模型是 SenseVoice（FunASR Model Open Source License v1.1），字体是思源黑体 / 思源宋体（SIL OFL 1.1）。
+
+**额外允许**：用「文章拆解视频」做你自己的视频，视频可以商用。转卖它本身，或打包进收费产品，不行。
